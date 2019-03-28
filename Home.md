@@ -2,9 +2,9 @@
 
 
 ## Integrantes:
-Mateo Freyre Alvarez
-Marcos Zemaitis
-Cristian Keegan
+* Mateo Freyre Alvarez
+* Marcos Zemaitis
+* Cristian Keegan
 
 
 
