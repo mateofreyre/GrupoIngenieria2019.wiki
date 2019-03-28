@@ -1,4 +1,4 @@
-# Proyecto Home switch home# 
+# Proyecto Home switch home
 
 
 ## Integrantes:
