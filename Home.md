@@ -16,4 +16,4 @@
 
 ## Entrega N2:
 ### [PGP](https://drive.google.com/drive/u/0/folders/1rlfkNYYHos07ICoS13-C2dKaF5zSWeWs)
-### [Diagrama entidad relacion](https://drive.google.com/file/d/11x_l_NAHR4aSQxvLQPZ10i0p46RG5ODh/view?usp=sharing)
+### [Diagrama entidad relacion](https://drive.google.com/file/d/1pH0Xzl5cVrog1UkQffO1psSTBxwXexMf/view?usp=sharing)
