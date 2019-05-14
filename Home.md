@@ -4,7 +4,7 @@
 ## Integrantes:
 * Mateo Freyre Alvarez
 * Marcos Zemaitis
-* Cristian Keegan
+* Christian Keegan
 
 
 
@@ -17,3 +17,7 @@
 ## Entrega N2:
 ### [PGP](https://drive.google.com/drive/u/0/folders/1rlfkNYYHos07ICoS13-C2dKaF5zSWeWs)
 ### [Diagrama entidad relacion](https://drive.google.com/file/d/1pH0Xzl5cVrog1UkQffO1psSTBxwXexMf/view?usp=sharing)
+
+## Sprint 1
+## Scrum Master - Keegan Christian
+14/05/2019: Se avanzo con el inicio de sesión, ABM de propiedades. Empezamos a trabajar con la creación de subastas
