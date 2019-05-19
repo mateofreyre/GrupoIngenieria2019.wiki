@@ -1,0 +1,1 @@
+18/05/2019: se avanzo con algunas vistas de la pagina, las funcionalidades de las propiedades y las subastas y se finalizo el inicio de sesion del administrador.
